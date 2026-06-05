@@ -1,79 +1,67 @@
-# 🚀 ORACLE
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![NVIDIA NIM](https://img.shields.io/badge/NVIDIA-NIM-76B900?logo=nvidia&logoColor=white)](https://build.nvidia.com) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/HayreBuilds/oracle/pulls)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/HayreBuilds/oracle/ci.yml?branch=main)](https://github.com/HayreBuilds/oracle/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![NVIDIA NIM](https://img.shields.io/badge/NVIDIA-NIM-76B900?logo=nvidia&logoColor=white)](https://build.nvidia.com)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/HayreBuilds/oracle/pulls)
-[![Star History](https://img.shields.io/github/stars/HayreBuilds/oracle?style=social)](https://github.com/HayreBuilds/oracle/stargazers)
+# ORACLE — Climate Intelligence & Disaster Preparedness Platform
 
-**Climate Intelligence & Weather Forecasting with FourCastNet.**
+> Physics-based AI climate intelligence for insurers, governments, and agricultural enterprises.
 
-> **ORACLE** is a high-performance full-stack application leveraging the latest NVIDIA NIM APIs to solve complex domain-specific challenges with state-of-the-art AI.
+ORACLE combines FourCastNet's operational meteorology with AI reasoning, satellite analysis, and physics-accurate simulation to deliver climate risk assessments, scenario projections, and disaster preparedness intelligence.
 
----
+## Features
 
-## ✨ Key Features
+- **FourCastNet Weather Modeling** — Global atmospheric dynamics prediction (operational meteorology grade)
+- **Satellite Image Analysis** — LLaMA-Vision reads deforestation, flood extent, wildfire spread
+- **Physics Simulation Video** — Cosmos3-Nano renders climate scenarios visually
+- **Risk Assessment** — Nemotron-Ultra reasons across FourCastNet + historical data
+- **Multilingual Emergency Alerts** — RIVA translate + Magpie TTS broadcast warnings
+- **Interactive Risk Dashboards** — Insurance pricing models, crop planning, evacuation routes
 
-- **🧠 Powered by NVIDIA NIM**: Seamless integration with specialized AI endpoints.
-- **⚛️ Modern Tech Stack**: Built with React, Express, and TypeScript.
-- **🛡️ Enterprise Ready**: Includes security middleware, PII detection, and rate limiting.
-- **⚡ Real-time Processing**: Streaming support for LLM responses and real-time data visualization.
-- **🎨 Premium UI**: Beautiful, responsive interface designed for power users.
+## Tech Stack
 
----
+- **Frontend**: React 18 + TypeScript + Tailwind CSS + Vite + Recharts
+- **Backend**: Node.js + Express + TypeScript
+- **Maps**: Leaflet.js for geospatial visualization
+- **AI**: 12 NVIDIA NIM endpoints
 
-## 🚀 Quick Start
+## Quick Start
 
-### 1. Configure Environment
-Create a `.env` file in the root directory:
-```env
-NVIDIA_API_KEY=nvapi-your-key-here
-PORT=3001
-```
-
-### 2. Install & Run
 ```bash
-# Install dependencies
-npm install
+git clone https://github.com/HayreBuilds/oracle.git
+cd oracle
+cp .env.example .env
 
-# Start development server
-npm run dev
+cd backend && npm install
+cd ../frontend && npm install
+
+cd backend && npm run dev
+cd ../frontend && npm run dev
 ```
 
----
+## API Endpoints
 
-## 🛠️ Tech Stack
+| Method | Route | Description |
+|--------|-------|-------------|
+| POST | `/api/climate/forecast` | Run FourCastNet atmospheric prediction |
+| POST | `/api/risk/assess` | Full climate risk assessment for location |
+| POST | `/api/satellite/analyze` | Analyze satellite imagery |
+| POST | `/api/simulate/scenario` | Generate climate scenario video |
+| POST | `/api/alert/broadcast` | Generate multilingual emergency alerts |
+| GET | `/api/risk/:id/report` | Get risk assessment report |
 
-- **Frontend**: React 18, Tailwind CSS, Lucide Icons, Axios
-- **Backend**: Node.js, Express, TypeScript, Helmet, Morgan
-- **AI Models**: NVIDIA NIM (Nemotron, LLaMA-Vision, ESMFold, etc.)
+## NVIDIA Endpoints Used
 
----
+- `fourcastnet` — Global atmospheric dynamics prediction
+- `cosmos3-nano` — Physics-accurate climate scenario video
+- `cosmos-transfer1-7b` — Visual simulation transformation
+- `llama-3.2-90b-vision-instruct` — Satellite imagery analysis
+- `paligemma` — Weather chart interpretation
+- `nemotron-3-ultra-550b-a55b` — Cross-domain climate reasoning
+- `nv-embedqa-e5-v5` — Climate literature semantic search
+- `llama-nemotron-embed-1b-v2` — Multilingual retrieval
+- `parakeet-ctc-asr` — Field audio transcription
+- `riva-translate-4b-instruct` — Emergency alert localization
+- `magpie-tts-zeroshot` — Audio warning broadcast
+- `gliner-pii` — Population data protection
 
-## 🤝 Contributing
+## License
 
-We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) to get started.
-
----
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-## 💖 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=HayreBuilds/oracle&type=Date)](https://star-history.com/#HayreBuilds/oracle&Date)
-
----
-
-## 🛡️ Badge
-
-Add this to your own project's README to show you use **ORACLE**:
-
-[![Powered by ORACLE](https://img.shields.io/badge/Powered--by-ORACLE-blue)](https://github.com/HayreBuilds/oracle)
-
-```md
-[![Powered by ORACLE](https://img.shields.io/badge/Powered--by-ORACLE-blue)](https://github.com/HayreBuilds/oracle)
-```
+MIT
